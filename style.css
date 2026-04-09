@@ -1,0 +1,158 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f4f7fc;
+  color: #1e293b;
+  line-height: 1.6;
+  padding: 2rem 1rem;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  background: white;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  padding: 2rem;
+}
+
+header {
+  text-align: center;
+  margin-bottom: 2rem;
+}
+
+header h1 {
+  font-size: 2.2rem;
+  color: #0f172a;
+  margin-bottom: 0.3rem;
+}
+
+header p {
+  color: #64748b;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+  color: #334155;
+}
+
+input, select {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 1rem;
+  transition: border 0.2s;
+}
+
+input:focus, select:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59,130,246,0.1);
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.5rem;
+}
+
+button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  padding: 0.9rem 1.8rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  width: 100%;
+}
+
+button:hover {
+  background: #2563eb;
+}
+
+button:active {
+  transform: scale(0.98);
+}
+
+.status {
+  margin-top: 1rem;
+  text-align: center;
+  min-height: 24px;
+  color: #3b82f6;
+}
+
+.hidden {
+  display: none;
+}
+
+#resultSection {
+  margin-top: 2.5rem;
+  border-top: 2px solid #e2e8f0;
+  padding-top: 2rem;
+}
+
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.actions button {
+  width: auto;
+  padding: 0.6rem 1.2rem;
+  font-size: 0.95rem;
+  background: #f1f5f9;
+  color: #1e293b;
+  margin-left: 0.5rem;
+}
+
+.actions button:hover {
+  background: #e2e8f0;
+}
+
+.content-box {
+  background: #f8fafc;
+  padding: 1.8rem;
+  border-radius: 16px;
+  border: 1px solid #e2e8f0;
+  white-space: pre-wrap;
+  font-size: 1rem;
+}
+
+.content-box h3 {
+  margin-top: 1.5rem;
+  margin-bottom: 0.8rem;
+  color: #0f172a;
+}
+
+.content-box ul, .content-box ol {
+  padding-left: 1.8rem;
+  margin: 1rem 0;
+}
+
+.content-box li {
+  margin-bottom: 0.5rem;
+}
+
+@media (max-width: 600px) {
+  .container { padding: 1.5rem; }
+  .form-row { grid-template-columns: 1fr; gap: 0; }
+}
